@@ -1,20 +1,20 @@
 {
-  "name": "faststream",
-  "package": "faststream",
-  "version": "1.0.0",
-  "title": "مكتبة faststream — مكتبة faststream للغة APL للغة APL",
-  "description": "مكتبة faststream للغة APL. كلمات عربية للغة APL تلف حزمة faststream.",
-  "entry": "faststream_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "faststream"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "faststream"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-faststream"
+ "name": "faststream",
+ "package": "faststream",
+ "version": "1.0.0",
+ "title": "مكتبة faststream للغة APL",
+ "description": "مكتبة faststream للغة APL. كلمات عربية للغة APL تلف حزمة faststream.",
+ "entry": "faststream_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "faststream"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "faststream"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-faststream"
 }
