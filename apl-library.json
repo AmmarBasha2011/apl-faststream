@@ -3,7 +3,7 @@
  "package": "faststream",
  "version": "1.0.0",
  "title": "مكتبة faststream للغة APL",
- "description": "مكتبة faststream للغة APL. كلمات عربية للغة APL تلف حزمة faststream.",
+ "description": "بناء خدمات الرسائل غير المتزامنة بأسماء عربية: تشغيل التطبيق وتقديمه كـ ASGI.",
  "entry": "faststream_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
